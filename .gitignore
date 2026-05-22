@@ -1,0 +1,8 @@
+.idea/
+.vscode/
+_pycache_/
+venv/
+env/
+
+.env
+bot_weather.db
